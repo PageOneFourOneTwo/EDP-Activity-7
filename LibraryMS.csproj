@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <EPPlusLicenseContext>NonCommercial</EPPlusLicenseContext>
+    <NoWarn>8618;8632</NoWarn>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>LibraryMS</AssemblyName>
+    <RootNamespace>LibraryMS</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- MySQL connector — install via: dotnet add package MySqlConnector -->
+    <PackageReference Include="MySqlConnector" Version="2.3.7" />
+    <PackageReference Include="EPPlus" Version="6.2.10" />
+  </ItemGroup>
+</Project>
