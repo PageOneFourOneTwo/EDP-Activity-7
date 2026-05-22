@@ -2,7 +2,7 @@ using System;
 using System.Windows.Forms;
 using LibraryMS.Database;
 using LibraryMS.Forms;
-
+    /// Commented for Activity 7.
 namespace LibraryMS
 {
     internal static class Program

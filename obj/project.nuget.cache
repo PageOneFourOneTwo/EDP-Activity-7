@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CwPklGmVCO0=",
+  "dgSpecHash": "6cdcemOrvEQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\detectivejordan\\Downloads\\LibraryMS_Mutuc\\LibraryMS\\LibraryMS.csproj",
+  "projectFilePath": "C:\\Users\\detectivejordan\\Downloads\\EDP-Activity-7\\LibraryMS.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\detectivejordan\\.nuget\\packages\\epplus\\6.2.10\\epplus.6.2.10.nupkg.sha512",
     "C:\\Users\\detectivejordan\\.nuget\\packages\\epplus.interfaces\\6.1.1\\epplus.interfaces.6.1.1.nupkg.sha512",

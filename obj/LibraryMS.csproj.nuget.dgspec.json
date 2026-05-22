@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\detectivejordan\\Downloads\\LibraryMS_Mutuc\\LibraryMS\\LibraryMS.csproj": {}
+    "C:\\Users\\detectivejordan\\Downloads\\EDP-Activity-7\\LibraryMS.csproj": {}
   },
   "projects": {
-    "C:\\Users\\detectivejordan\\Downloads\\LibraryMS_Mutuc\\LibraryMS\\LibraryMS.csproj": {
+    "C:\\Users\\detectivejordan\\Downloads\\EDP-Activity-7\\LibraryMS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\detectivejordan\\Downloads\\LibraryMS_Mutuc\\LibraryMS\\LibraryMS.csproj",
+        "projectUniqueName": "C:\\Users\\detectivejordan\\Downloads\\EDP-Activity-7\\LibraryMS.csproj",
         "projectName": "LibraryMS",
-        "projectPath": "C:\\Users\\detectivejordan\\Downloads\\LibraryMS_Mutuc\\LibraryMS\\LibraryMS.csproj",
+        "projectPath": "C:\\Users\\detectivejordan\\Downloads\\EDP-Activity-7\\LibraryMS.csproj",
         "packagesPath": "C:\\Users\\detectivejordan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\detectivejordan\\Downloads\\LibraryMS_Mutuc\\LibraryMS\\obj\\",
+        "outputPath": "C:\\Users\\detectivejordan\\Downloads\\EDP-Activity-7\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\detectivejordan\\AppData\\Roaming\\NuGet\\NuGet.Config"
